@@ -102,16 +102,6 @@ I enjoy solving real engineering problems, from debugging native playback behavi
 | **Retenzo** | QR-based loyalty programs, points, rewards, redemption and merchant dashboards. | **[Play Store](https://play.google.com/store/apps/details?id=com.retenzo.app)** · **[App Store](https://apps.apple.com/us/app/retenzo/id6836878174)** |
 | **VinMain** | VIN scanning, real-time chat, offline storage, vehicle diagnostics and Stripe payments. | **[Play Store](https://play.google.com/store/apps/details?id=com.vinmain)** · **[App Store](https://apps.apple.com/us/app/vinmain-inc/id6505096496)** |
 
-## 🚀 Currently Building
-
-### 🪔 [BHAV — Daily Bhakti & Meditation](https://github.com/ut88080/bhav)
-
-A peaceful, offline-first spiritual companion for Android and iOS, designed around daily Bhakti, Shlokas, Jaap and meditation.
-
-- **Architecture:** Flutter, Riverpod, Clean Architecture and offline-first caching.
-- **Experience:** Sanskrit texts, Hinglish transliterations and English meanings.
-- **Features:** Haptic Jaap Mala counter, background audio and push notifications.
-- **Design:** Minimal dark mode, smooth animations and thoughtful typography.
 
 ## 📊 GitHub Activity
 
